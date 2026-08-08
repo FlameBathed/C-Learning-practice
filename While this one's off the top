@@ -1,0 +1,11 @@
+#instance <needToPickAnInstanceToWorkWith>
+// need to recap the C++ "shebang" lines
+
+int main() {
+int num=0
+  while (num<=20) {
+  cout << num;
+  num+=2;
+//do I need to tab out the {}s for the while loop within the main function?
+  }
+}
