@@ -7,5 +7,5 @@ string value="string";
 int number;
 number=39;
 double temp = 133.3;
-cout << "Today's low is " number; endl; << "and today's high is " temp;
+cout << "Today's low is " number << endl; << "and today's high is " temp;
 }
